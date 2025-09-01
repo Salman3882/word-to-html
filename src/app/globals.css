@@ -43,6 +43,200 @@ body {
   line-height: 1.25;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif;
 }
+/* Interactive author links */
+.interactive-author {
+  color: #3b82f6;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  padding: 1px 2px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.interactive-author:hover {
+  background-color: #dbeafe;
+  text-decoration-style: solid;
+  color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+}
+
+/* Author anchor points in references */
+.author-anchor {
+  position: absolute;
+  visibility: hidden;
+}
+
+/* Reference highlighting */
+.reference-item {
+  transition: all 0.3s ease;
+}
+
+.reference-item.highlighted {
+  background-color: #fef3c7 !important;
+  border: 2px solid #f59e0b !important;
+  border-radius: 8px !important;
+}
+
+/* Reference styling remains the same */
+.reference-entry {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-left: 4px solid #3b82f6;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reference-item {
+  position: relative;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.reference-item:hover {
+  background-color: #f8fafc;
+}
+
+/* Style for ordered and unordered reference lists */
+ol.references-list, 
+ul.references-list {
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+ol.references-list li,
+ul.references-list li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+  position: relative;
+}
+
+/* Ensure list markers are visible */
+ol li::marker {
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+ul li::marker {
+  color: #3b82f6;
+}
+
+.ref-number {
+  display: inline-block;
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  font-size: 0.875rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+  min-width: 2rem;
+  text-align: center;
+}
+
+.ref-authors {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.author-separator {
+  color: #6b7280;
+  margin: 0 0.25rem;
+}
+
+.ref-title {
+  font-style: italic;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ref-journal {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #6b7280;
+  background: #f3f4f6;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.ref-link {
+  display: inline-block;
+  font-size: 0.75rem;
+  background: #e5e7eb;
+  color: #374151;
+  padding: 0.125rem 0.375rem;
+  border-radius: 12px;
+  margin: 0.125rem 0.25rem 0.125rem 0;
+}
+
+.ref-extra {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0.25rem 0;
+}
+
+/* Article content styling */
+.article-content {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.article-content h1, 
+.article-content h2, 
+.article-content h3 {
+  scroll-margin-top: 100px;
+  color: #1f2937;
+}
+
+.article-content p {
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+}
+
+.article-content a {
+  color: #3b82f6;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.article-content a:hover {
+  border-bottom-color: #3b82f6;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
 
 .article-content h1 { 
   font-size: 2.5rem; 
